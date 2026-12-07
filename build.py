@@ -29,6 +29,7 @@ SITE = {
     "build_date": date(2026, 12, 7),
     "show_impressum": True,
     "goatcounter": "",
+    "google_site_verification": "",
 }
 
 LEGAL_PENDING = "Angaben folgen in Kürze."
@@ -47,6 +48,10 @@ def load_site_config() -> None:
         SITE["show_impressum"] = bool(data["show_impressum"])
     code = str(data.get("goatcounter") or "").strip().lower()
     SITE["goatcounter"] = code if re.fullmatch(r"[a-z0-9-]+", code) else ""
+    token = str(data.get("google_site_verification") or "").strip()
+    SITE["google_site_verification"] = (
+        token if re.fullmatch(r"[A-Za-z0-9_-]+", token) else ""
+    )
     legal = data.get("legal") or {}
     if isinstance(legal, dict):
         LEGAL.update({str(k): "" if v is None else str(v) for k, v in legal.items()})
@@ -415,6 +420,9 @@ def wrap_page(*, title: str, description: str, current: str, content: str, extra
             )
             if SITE.get("goatcounter")
             else ""
+        ),
+        google_site_verification=html.escape(
+            SITE.get("google_site_verification") or "", quote=True
         ),
     )
 

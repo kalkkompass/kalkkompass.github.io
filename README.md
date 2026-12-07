@@ -62,7 +62,7 @@ Leere Felder in `site.json` unter `legal` werden auf der Impressum-Seite als „
 }
 ```
 
-In `site.json` schaltet `"goatcounter": "kalkkompass"` den cookielosen Besucherzähler ein (Skript in jeder Seite). Ein leerer Wert entfernt ihn wieder.
+In `site.json` schaltet `"goatcounter": "kalkkompass"` den cookielosen Besucherzähler ein (Skript in jeder Seite). Ein leerer Wert entfernt ihn wieder. `"google_site_verification"` setzt den Bestätigungs-Meta-Tag für die Google Search Console; ohne Wert entfällt der Tag.
 
 ## Rechtliches
 
