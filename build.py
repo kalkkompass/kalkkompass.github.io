@@ -28,6 +28,7 @@ SITE = {
     "base_url": "https://kalkkompass.github.io",
     "build_date": date(2026, 12, 7),
     "show_impressum": True,
+    "goatcounter": "",
 }
 
 LEGAL_PENDING = "Angaben folgen in Kürze."
@@ -44,6 +45,8 @@ def load_site_config() -> None:
         SITE["base_url"] = str(data["base_url"]).rstrip("/")
     if "show_impressum" in data:
         SITE["show_impressum"] = bool(data["show_impressum"])
+    code = str(data.get("goatcounter") or "").strip().lower()
+    SITE["goatcounter"] = code if re.fullmatch(r"[a-z0-9-]+", code) else ""
     legal = data.get("legal") or {}
     if isinstance(legal, dict):
         LEGAL.update({str(k): "" if v is None else str(v) for k, v in legal.items()})
@@ -404,6 +407,15 @@ def wrap_page(*, title: str, description: str, current: str, content: str, extra
         year=year,
         canonical=abs_url(canonical),
         show_impressum="1" if SITE.get("show_impressum") else "",
+        goatcounter=SITE.get("goatcounter") or "",
+        goatcounter_url=(
+            html.escape(
+                f"https://{SITE['goatcounter']}.goatcounter.com/count",
+                quote=True,
+            )
+            if SITE.get("goatcounter")
+            else ""
+        ),
     )
 
 

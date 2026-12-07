@@ -13,7 +13,7 @@ content/articles/    Ratgeber als Markdown mit YAML-Frontmatter
 content/pages/       Impressum, Datenschutz, Hinweise
 templates/           HTML-Rahmen
 static/              styles.css, rechner.js, favicon.svg
-site.json            Basis-URL, Schalter `show_impressum` und Angaben für Impressum/Datenschutz
+site.json            Basis-URL, Schalter `show_impressum`, GoatCounter-Code und Angaben für Impressum/Datenschutz
 build.py             Generator, ohne Python-Abhängigkeiten
 public-site/         wird lokal und in GitHub Actions erzeugt, nicht ins Repo gelegt
 .github/workflows/pages.yml   Build und Deploy nach GitHub Pages
@@ -61,6 +61,8 @@ Leere Felder in `site.json` unter `legal` werden auf der Impressum-Seite als „
   "hosting_privacy_url": "…"
 }
 ```
+
+In `site.json` schaltet `"goatcounter": "kalkkompass"` den cookielosen Besucherzähler ein (Skript in jeder Seite). Ein leerer Wert entfernt ihn wieder.
 
 ## Rechtliches
 
