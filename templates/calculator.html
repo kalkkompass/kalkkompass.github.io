@@ -1,0 +1,32 @@
+<form class="calc" id="haerte-rechner" action="#rechner-ergebnis" method="get">
+  <fieldset>
+    <legend class="visually-hidden">Wasserhärte eingeben</legend>
+    <div class="calc-grid">
+      <div class="field">
+        <label for="haerte-wert">Messwert</label>
+        <input type="number" inputmode="decimal" min="0" max="1000" step="any" id="haerte-wert" name="wert" value="18" required>
+      </div>
+      <div class="field">
+        <label for="haerte-einheit">Einheit</label>
+        <select id="haerte-einheit" name="einheit">
+          <option value="dh" selected>Grad deutscher Härte (°dH)</option>
+          <option value="mmol">Millimol je Liter (mmol/l CaCO₃)</option>
+          <option value="fh">Grad französischer Härte (°fH)</option>
+          <option value="ppm">ppm bzw. mg/l als CaCO₃</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="haerte-streifen">Oder: Teststreifen grob einordnen</label>
+      <select id="haerte-streifen" name="streifen">
+        <option value="">Kein Streifen – Zahlenwert verwenden</option>
+        <option value="weich">Eher weich (typisch unter 8,4 °dH)</option>
+        <option value="mittel">Eher mittel (typisch 8,4–14 °dH)</option>
+        <option value="hart">Eher hart (typisch über 14 °dH)</option>
+      </select>
+      <p class="field-help">Ein Streifen ersetzt nicht den genauen Wert. Viele Geräte bringen eigene Streifen mit einer 1-bis-4-Skala mit – die folgt dann der Geräteanleitung, nicht automatisch dem WRMG.</p>
+    </div>
+    <button type="submit" class="btn">Härtebereich anzeigen</button>
+  </fieldset>
+  <div class="calc-result" id="rechner-ergebnis" role="status" aria-live="polite" hidden></div>
+</form>

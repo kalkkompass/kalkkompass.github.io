@@ -1,0 +1,23 @@
+<section class="hero">
+  <div class="shell">
+    <p class="eyebrow">Für den Haushalt in Deutschland, Österreich und der Schweiz</p>
+    <h1>Hartes Wasser, klare Schritte</h1>
+    <p class="lead">{{site_name}} hilft dir, den Härtegrad deines Leitungswassers einzuordnen und daraus die Pflege für Kaffeevollautomat, Spülmaschine und Co. abzuleiten. Keine Kaufberatung im Wochenrhythmus, sondern nachvollziehbare Hinweise aus Herstelleranleitungen und dem Wasch- und Reinigungsmittelgesetz.</p>
+  </div>
+</section>
+
+<section class="calculator-section" id="rechner" aria-labelledby="rechner-heading">
+  <div class="shell">
+    <h2 id="rechner-heading">Wasserhärte-Rechner</h2>
+    <p>Gib deinen Wert ein oder wähle das Ergebnis eines Teststreifens. Der Rechner rechnet um und zeigt den Härtebereich nach §&nbsp;9 WRMG. Die Pflegehinweise sind eine Orientierung – maßgeblich bleibt die Anleitung deines Geräts.</p>
+    {% include "calculator.html" %}
+  </div>
+</section>
+
+<section class="ratgeber" id="ratgeber" aria-labelledby="ratgeber-heading">
+  <div class="shell">
+    <h2 id="ratgeber-heading">Erste Ratgeber</h2>
+    <p>Fünf praxisnahe Texte zum Start. Jeder Artikel nennt seine Quellen am Ende.</p>
+    {{article_list}}
+  </div>
+</section>

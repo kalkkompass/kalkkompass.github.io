@@ -1,0 +1,15 @@
+<article class="article">
+  <header class="page-header">
+    <p class="eyebrow">Ratgeber</p>
+    <h1>{{title}}</h1>
+    <p class="lead">{{description}}</p>
+    <p class="meta">
+      <time>{{date_fmt}}</time>
+      {% if show_updated %}<span>Aktualisiert am {{updated_fmt}}</span>{% endif %}
+    </p>
+  </header>
+  <div class="prose">
+    {{body}}
+  </div>
+  <p class="back"><a href="/#ratgeber">Alle Ratgeber</a></p>
+</article>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkkompass</title>
+  <meta name="description" content="Wasserhärte verstehen und Haushaltsgeräte pflegen: Kaffeevollautomat, Spülmaschine und Kalk im Alltag. Mit Rechner nach dem Wasch- und Reinigungsmittelgesetz.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="alternate" type="application/rss+xml" title="Kalkkompass" href="/feed.xml">
+  <script defer src="/rechner.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/">
+        <span class="wordmark__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" focusable="false">
+            <circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 6.5v5M16 20.5v5M6.5 16h5M20.5 16h5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 16 L20.2 9.8 L16.8 16.8 Z" fill="currentColor"/>
+            <circle cx="16" cy="16" r="1.6" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="wordmark__text">
+          <strong>Kalkkompass</strong>
+          <em>Orientierung bei hartem Wasser</em>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="/" class="is-active" aria-current="page">Start</a>
+          <a href="/rechner/">Härte-Rechner</a>
+          <a href="/#ratgeber">Ratgeber</a>
+          <a href="/hinweise/">Hinweise</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt">
+    <section class="hero">
+  <div class="shell">
+    <p class="eyebrow">Für den Haushalt in Deutschland, Österreich und der Schweiz</p>
+    <h1>Hartes Wasser, klare Schritte</h1>
+    <p class="lead">Kalkkompass hilft dir, den Härtegrad deines Leitungswassers einzuordnen und daraus die Pflege für Kaffeevollautomat, Spülmaschine und Co. abzuleiten. Keine Kaufberatung im Wochenrhythmus, sondern nachvollziehbare Hinweise aus Herstelleranleitungen und dem Wasch- und Reinigungsmittelgesetz.</p>
+  </div>
+</section>
+
+<section class="calculator-section" id="rechner" aria-labelledby="rechner-heading">
+  <div class="shell">
+    <h2 id="rechner-heading">Wasserhärte-Rechner</h2>
+    <p>Gib deinen Wert ein oder wähle das Ergebnis eines Teststreifens. Der Rechner rechnet um und zeigt den Härtebereich nach §&nbsp;9 WRMG. Die Pflegehinweise sind eine Orientierung – maßgeblich bleibt die Anleitung deines Geräts.</p>
+    <form class="calc" id="haerte-rechner" action="#rechner-ergebnis" method="get">
+  <fieldset>
+    <legend class="visually-hidden">Wasserhärte eingeben</legend>
+    <div class="calc-grid">
+      <div class="field">
+        <label for="haerte-wert">Messwert</label>
+        <input type="number" inputmode="decimal" min="0" max="1000" step="any" id="haerte-wert" name="wert" value="18" required>
+      </div>
+      <div class="field">
+        <label for="haerte-einheit">Einheit</label>
+        <select id="haerte-einheit" name="einheit">
+          <option value="dh" selected>Grad deutscher Härte (°dH)</option>
+          <option value="mmol">Millimol je Liter (mmol/l CaCO₃)</option>
+          <option value="fh">Grad französischer Härte (°fH)</option>
+          <option value="ppm">ppm bzw. mg/l als CaCO₃</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="haerte-streifen">Oder: Teststreifen grob einordnen</label>
+      <select id="haerte-streifen" name="streifen">
+        <option value="">Kein Streifen – Zahlenwert verwenden</option>
+        <option value="weich">Eher weich (typisch unter 8,4 °dH)</option>
+        <option value="mittel">Eher mittel (typisch 8,4–14 °dH)</option>
+        <option value="hart">Eher hart (typisch über 14 °dH)</option>
+      </select>
+      <p class="field-help">Ein Streifen ersetzt nicht den genauen Wert. Viele Geräte bringen eigene Streifen mit einer 1-bis-4-Skala mit – die folgt dann der Geräteanleitung, nicht automatisch dem WRMG.</p>
+    </div>
+    <button type="submit" class="btn">Härtebereich anzeigen</button>
+  </fieldset>
+  <div class="calc-result" id="rechner-ergebnis" role="status" aria-live="polite" hidden></div>
+</form>
+
+  </div>
+</section>
+
+<section class="ratgeber" id="ratgeber" aria-labelledby="ratgeber-heading">
+  <div class="shell">
+    <h2 id="ratgeber-heading">Erste Ratgeber</h2>
+    <p>Fünf praxisnahe Texte zum Start. Jeder Artikel nennt seine Quellen am Ende.</p>
+    <ul class="article-list">
+<li><a href="/delonghi-magnifica-s-entkalken/"><span class="article-list__title">De’Longhi Magnifica S entkalken: Ablauf, Intervall und welcher Entkalker</span><span class="article-list__desc">Schritt für Schritt nach der deutschen Bedienungsanleitung der ECAM21.110, ECAM21.117 und ECAM22.110 – plus dem, was die offizielle FAQ ergänzt.</span><span class="article-list__meta">7. Dezember 2026</span></a></li>
+<li><a href="/wasserhaerte-kaffeevollautomat-einstellen/"><span class="article-list__title">Wasserhärte am Kaffeevollautomaten richtig einstellen</span><span class="article-list__desc">Warum die Werkseinstellung oft zu hoch ist, wie du den Wert bestimmst und wie De’Longhi, Siemens, Philips und Jura die Härte in der Anleitung einstellen lassen.</span><span class="article-list__meta">7. Dezember 2026</span></a></li>
+<li><a href="/siemens-eq6-bruehgruppe-reinigen/"><span class="article-list__title">Siemens EQ.6: Brühgruppe ausbauen und reinigen</span><span class="article-list__desc">Die Schritte aus der Siemens-Gebrauchsanleitung der Baureihe TE6 und der offiziellen Pflegeseite zur EQ.6 plus – ohne erfundenes Intervall.</span><span class="article-list__meta">7. Dezember 2026</span></a></li>
+<li><a href="/wasserfilter-hartes-wasser/"><span class="article-list__title">Wasserfilter ja oder nein bei hartem Wasser</span><span class="article-list__desc">Was De’Longhi, Siemens, Jura und Philips zu Tankfiltern sagen – und warum ein Filter das Entkalken nicht bei jedem Gerät ersetzt.</span><span class="article-list__meta">7. Dezember 2026</span></a></li>
+<li><a href="/spuelmaschine-hartes-wasser/"><span class="article-list__title">Spülmaschine bei hartem Wasser: Salz, Klarspüler und Tabs</span><span class="article-list__desc">Was eine aktuelle Bosch-Gebrauchsanleitung zu Enthärtungsanlage, Spezialsalz, Klarspüler und kombinierten Reinigern sagt – und wo du den Härtewert nachschlagen musst.</span><span class="article-list__meta">7. Dezember 2026</span></a></li>
+</ul>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p class="footer-note">Noch keine Affiliate-Links. Sobald welche gesetzt sind, kennzeichnen wir sie als Werbung.</p>
+      <nav aria-label="Rechtliches">
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutz</a>
+        <a href="/hinweise/">Hinweise und Werbung</a>
+        <a href="/feed.xml">RSS</a>
+      </nav>
+      <p class="footer-copy">© 2026 Kalkkompass. Ein kleines Nachschlagewerk, kein Ersatz für die Geräteanleitung.</p>
+    </div>
+  </footer>
+</body>
+</html>
