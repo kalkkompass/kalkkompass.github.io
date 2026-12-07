@@ -1,19 +1,15 @@
 ---
-title: "Hinweise und Werbung"
+title: "Hinweise"
 slug: hinweise
-description: "Quellen, Haftung und Kennzeichnung von Affiliate-Links, sobald sie gesetzt werden."
+description: "Quellen, Haftung und der Hinweis, dass diese Seite derzeit privat ist und keine Werbung enthält."
 date: 2026-12-07
 ---
 
-## Werbung und Affiliate-Links
+## Private Informationsseite
 
-Auf Kalkkompass sind **derzeit keine Affiliate-Links** und keine bezahlten Produktverlinkungen eingerichtet. An Stellen, an denen später ein Produkttyp verlinkt werden kann, steht ein sichtbarer Platzhalter („Produkthinweis“).
+Kalkkompass ist derzeit eine **private Informationsseite**. Sie enthält **keine Werbung**, **keine bezahlten Produktverlinkungen** und **keine Affiliate-Links**. An manchen Stellen steht ein sichtbarer Platzhalter („Produkthinweis“) für einen Produkttyp aus der Herstellerangabe. Das ist kein Kaufangebot und kein Werbelink.
 
-Sobald ein solcher Link live geht, gilt:
-
-- Der Link wird als **Werbung** bzw. **Affiliate-Link** gekennzeichnet.
-- Wenn du über einen solchen Link kaufst, kann die Betreiberin oder der Betreiber der Site eine Provision vom Shop oder Netzwerk erhalten. Für dich soll sich der Preis dadurch nicht ändern.
-- Die Auswahl der genannten Produkttypen folgt der Herstellerangabe (zum Beispiel dem vom Gerätehersteller vorgesehenen Entkalker), nicht einer bezahlten Testsieger-Logik. Das ändert nichts an der Kennzeichnungspflicht.
+Sollte die Seite später geschäftsmäßig betrieben werden, gilt: Solche Links würden als Werbung gekennzeichnet, und vor dem ersten Partnerlink oder der ersten Anzeige muss ein vollständiges Impressum veröffentlicht sein.
 
 Dieser Hinweis steht zusätzlich in verkürzter Form im Fuß jeder Seite.
 

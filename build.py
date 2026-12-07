@@ -27,6 +27,7 @@ SITE = {
     "language": "de",
     "base_url": "https://kalkkompass.github.io",
     "build_date": date(2026, 12, 7),
+    "show_impressum": True,
 }
 
 LEGAL_PENDING = "Angaben folgen in Kürze."
@@ -41,6 +42,8 @@ def load_site_config() -> None:
     data = json.loads(path.read_text(encoding="utf-8"))
     if data.get("base_url"):
         SITE["base_url"] = str(data["base_url"]).rstrip("/")
+    if "show_impressum" in data:
+        SITE["show_impressum"] = bool(data["show_impressum"])
     legal = data.get("legal") or {}
     if isinstance(legal, dict):
         LEGAL.update({str(k): "" if v is None else str(v) for k, v in legal.items()})
@@ -134,9 +137,10 @@ def affiliate_block(slot: str) -> str:
     return (
         f'<aside class="product-hint" data-affiliate-slot="{html.escape(slot)}">\n'
         f'  <p class="product-hint__kicker">Produkthinweis</p>\n'
-        f"  <p>Hier kann später ein Link zu diesem Produkttyp stehen: "
-        f"<strong>{html.escape(hint)}</strong>. "
-        f"Aktuell setzen wir noch keine Affiliate-Links.</p>\n"
+        f"  <p>Die Seite ist derzeit privat und enthält keine Werbung "
+        f"und keine Partnerlinks. Hier kann später ein Hinweis zu diesem "
+        f"Produkttyp stehen: "
+        f"<strong>{html.escape(hint)}</strong>.</p>\n"
         f"</aside>\n"
     )
 
@@ -399,6 +403,7 @@ def wrap_page(*, title: str, description: str, current: str, content: str, extra
         extra_head=extra_head,
         year=year,
         canonical=abs_url(canonical),
+        show_impressum="1" if SITE.get("show_impressum") else "",
     )
 
 
@@ -418,6 +423,8 @@ def build() -> None:
     articles = load_markdown_entries(CONTENT / "articles")
     articles.sort(key=lambda a: (a["order"], a["date"]))
     pages = {e["slug"]: e for e in load_markdown_entries(CONTENT / "pages")}
+    if not SITE.get("show_impressum"):
+        pages.pop("impressum", None)
 
     print("Building Kalkkompass …")
     for a in articles:

@@ -5,9 +5,7 @@ description: "Datenschutzhinweise für diese statische Website. Keine Cookies, k
 date: 2026-12-07
 ---
 
-Verantwortlich für die Datenverarbeitung auf dieser Website ist die im [Impressum](/impressum/) genannte Person:
-
-{{legal.name}}, {{legal.address}}, E-Mail: {{legal.email}}
+Diese Website ist derzeit eine private Informationsseite ohne Werbung und ohne Partnerlinks. Eine namentlich genannte verantwortliche Person wird veröffentlicht, sobald die Seite geschäftsmäßig betrieben wird. Bis dahin gelten die folgenden technischen Hinweise.
 
 Diese Erklärung beschreibt den Stand der technischen Einrichtung: eine statische Website ohne Nutzerkonto, ohne Kommentarfunktion, ohne eingebettete Drittanbieter-Karten, ohne Analyse- oder Werbe-Skripte und ohne Cookies, die diese Site selbst setzt.
 
@@ -27,7 +25,7 @@ Sollte später ein Dienst ergänzt werden, der Cookies oder personenbezogene Dat
 
 ## Keine Kontaktformulare
 
-Ein Kontaktformular ist derzeit nicht eingerichtet. Schreibst du uns an die im Impressum genannte Adresse, verarbeiten wir deine Angaben nur zur Beantwortung der Anfrage.
+Ein Kontaktformular ist derzeit nicht eingerichtet. Es gibt derzeit keine veröffentlichte Kontaktadresse.
 
 ## Deine Rechte
 

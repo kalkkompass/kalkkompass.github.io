@@ -1,6 +1,6 @@
 # Kalkkompass
 
-Statische Website rund um Wasserhärte und die Pflege von Kaffeevollautomat und Spülmaschine. Texte auf Deutsch, Du-Form. Keine Tracker, keine Cookies, noch keine Affiliate-Links.
+Statische Website rund um Wasserhärte und die Pflege von Kaffeevollautomat und Spülmaschine. Texte auf Deutsch, Du-Form. Keine Tracker, keine Cookies. Derzeit eine private Informationsseite ohne Werbung und ohne Affiliate-Links.
 
 **Live:** https://kalkkompass.github.io/
 
@@ -13,7 +13,7 @@ content/articles/    Ratgeber als Markdown mit YAML-Frontmatter
 content/pages/       Impressum, Datenschutz, Hinweise
 templates/           HTML-Rahmen
 static/              styles.css, rechner.js, favicon.svg
-site.json            Basis-URL und Angaben für Impressum/Datenschutz
+site.json            Basis-URL, Schalter `show_impressum` und Angaben für Impressum/Datenschutz
 build.py             Generator, ohne Python-Abhängigkeiten
 public-site/         wird lokal und in GitHub Actions erzeugt, nicht ins Repo gelegt
 .github/workflows/pages.yml   Build und Deploy nach GitHub Pages
@@ -41,11 +41,16 @@ Im Fließtext erlaubt: Überschriften, Listen, Links, Tabellen, Zitate und der P
 3. Optional lokal prüfen: `python3 build.py`, dann `python3 -m http.server 4173 --directory public-site`.
 4. Committen und nach `main` pushen. Die GitHub-Action baut die Site und veröffentlicht sie automatisch unter https://kalkkompass.github.io/.
 
-## Impressum und Datenschutz ausfüllen
+## Impressum und Datenschutz
 
-Leere Felder in `site.json` unter `legal` werden auf der Site als „Angaben folgen in Kürze.“ ausgegeben. Name, Anschrift und E-Mail dort eintragen, dann committen und pushen:
+Die Impressum-Seite wird über `show_impressum` in `site.json` gesteuert. Steht der Schalter auf `false`, wird die Seite nicht gebaut und erscheint weder in Navigation, Fußzeile noch Sitemap. Die Datei `content/pages/impressum.md` und die Felder unter `legal` bleiben erhalten, damit sich das Impressum später wieder einschalten lässt.
+
+**Wichtig:** Bevor der erste Affiliate-Link oder die erste Werbung auf die Site kommt, muss `show_impressum` wieder auf `true` stehen und die Felder unter `legal` vollständig ausgefüllt sein (Name, ladungsfähige Anschrift, E-Mail). Erst dann committen und pushen.
+
+Leere Felder in `site.json` unter `legal` werden auf der Impressum-Seite als „Angaben folgen in Kürze.“ ausgegeben:
 
 ```json
+"show_impressum": false,
 "legal": {
   "name": "",
   "address": "",
@@ -59,4 +64,4 @@ Leere Felder in `site.json` unter `legal` werden auf der Site als „Angaben fol
 
 ## Rechtliches
 
-In Deutschland braucht eine geschäftsmäßige Site (auch mit späteren Affiliate-Links) ein Impressum nach § 5 DDG sowie eine Datenschutzerklärung. Affiliate-Links sind als Werbung zu kennzeichnen; der Text dazu liegt unter `/hinweise/` und im Fuß der Seiten.
+In Deutschland braucht eine geschäftsmäßige Site (auch mit Affiliate-Links) ein Impressum nach § 5 DDG sowie eine Datenschutzerklärung. Affiliate-Links sind als Werbung zu kennzeichnen; der vorbereitete Text dazu liegt unter `/hinweise/` und im Fuß der Seiten. Die Site bleibt privat und ohne Werbung, solange das Impressum ausgeblendet ist.

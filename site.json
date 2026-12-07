@@ -1,5 +1,6 @@
 {
   "base_url": "https://kalkkompass.github.io",
+  "show_impressum": false,
   "legal": {
     "name": "",
     "address": "",
