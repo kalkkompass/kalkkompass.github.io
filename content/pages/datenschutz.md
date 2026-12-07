@@ -7,15 +7,17 @@ date: 2026-12-07
 
 Verantwortlich für die Datenverarbeitung auf dieser Website ist die im [Impressum](/impressum/) genannte Person:
 
-[NAME], [ADRESSE], E-Mail: [E-MAIL]
+{{legal.name}}, {{legal.address}}, E-Mail: {{legal.email}}
 
 Diese Erklärung beschreibt den Stand der technischen Einrichtung: eine statische Website ohne Nutzerkonto, ohne Kommentarfunktion, ohne eingebettete Drittanbieter-Karten, ohne Analyse- oder Werbe-Skripte und ohne Cookies, die diese Site selbst setzt.
 
 ## Hosting
 
-Beim Aufruf einer Website verarbeitet der jeweilige Hosting-Anbieter technisch notwendige Server-Logdaten (typischerweise IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, übertragene Datenmenge, Browserkennung). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (technisch sicherer Betrieb). Welche Fristen und Standorte gelten, hängt vom später gewählten Anbieter ab (zum Beispiel GitHub Pages oder Cloudflare Pages) und muss hier vor dem öffentlichen Betrieb um den Namen, den Ort und den Link zur Datenschutzerklärung des Hosters ergänzt werden:
+Beim Aufruf einer Website verarbeitet der jeweilige Hosting-Anbieter technisch notwendige Server-Logdaten (typischerweise IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, übertragene Datenmenge, Browserkennung). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (technisch sicherer Betrieb).
 
-[HOSTING-ANBIETER], [DATENSCHUTZ-URL DES HOSTERS]
+Diese Website wird bereitgestellt von: {{legal.hosting_provider}}
+
+Datenschutzhinweise des Hosters: {{legal.hosting_privacy_url}}
 
 ## Keine Cookies, keine Analyse
 

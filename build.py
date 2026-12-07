@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 import shutil
 from datetime import date, datetime
@@ -24,9 +25,50 @@ SITE = {
         "Mit Rechner nach dem Wasch- und Reinigungsmittelgesetz."
     ),
     "language": "de",
-    "base_url": "",  # relative; set e.g. https://kalkkompass.de when live
+    "base_url": "https://kalkkompass.github.io",
     "build_date": date(2026, 12, 7),
 }
+
+LEGAL_PENDING = "Angaben folgen in Kürze."
+LEGAL: dict[str, str] = {}
+
+
+def load_site_config() -> None:
+    """Fill SITE and LEGAL from site.json (easy to update without touching code)."""
+    path = ROOT / "site.json"
+    if not path.exists():
+        return
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if data.get("base_url"):
+        SITE["base_url"] = str(data["base_url"]).rstrip("/")
+    legal = data.get("legal") or {}
+    if isinstance(legal, dict):
+        LEGAL.update({str(k): "" if v is None else str(v) for k, v in legal.items()})
+
+
+def abs_url(path: str = "/") -> str:
+    base = SITE["base_url"].rstrip("/")
+    if not path or path == "/":
+        return base + "/"
+    if path.startswith("http://") or path.startswith("https://"):
+        return path
+    return base + (path if path.startswith("/") else "/" + path)
+
+
+def legal_value(key: str) -> str:
+    val = (LEGAL.get(key) or "").strip()
+    if not val:
+        return LEGAL_PENDING
+    if key == "hosting_privacy_url" and val.startswith("http"):
+        return f"[{val}]({val})"
+    return val
+
+
+def apply_legal_placeholders(text: str) -> str:
+    def repl(match: re.Match) -> str:
+        return legal_value(match.group(1))
+
+    return re.sub(r"\{\{legal\.([a-z_]+)\}\}", repl, text)
 
 AFFILIATE_HINTS = {
     "entkalker": "Entkalker, den der Gerätehersteller für dein Modell vorsieht",
@@ -298,7 +340,7 @@ def load_markdown_entries(folder: Path) -> list[dict]:
                 "updated": upd,
                 "date_fmt": fmt_date(pub),
                 "updated_fmt": fmt_date(upd),
-                "body_html": markdown_to_html(body),
+                "body_html": markdown_to_html(apply_legal_placeholders(body)),
                 "word_count": len(re.findall(r"\w+", body, flags=re.UNICODE)),
                 "order": int(meta["order"]) if meta.get("order") else 99,
             }
@@ -356,11 +398,12 @@ def wrap_page(*, title: str, description: str, current: str, content: str, extra
         content=content,
         extra_head=extra_head,
         year=year,
-        canonical=canonical,
+        canonical=abs_url(canonical),
     )
 
 
 def build() -> None:
+    load_site_config()
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
@@ -463,7 +506,7 @@ def build() -> None:
     urls = ["/"] + ["/rechner/"] + [a["url"] for a in articles] + [f"/{s}/" for s in pages]
     urlset = []
     for u in urls:
-        urlset.append(f"  <url><loc>{u}</loc></url>")
+        urlset.append(f"  <url><loc>{abs_url(u)}</loc></url>")
     write(
         OUT / "sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -477,8 +520,8 @@ def build() -> None:
         items.append(
             "    <item>\n"
             f"      <title>{html.escape(a['title'])}</title>\n"
-            f"      <link>{a['url']}</link>\n"
-            f"      <guid>{a['url']}</guid>\n"
+            f"      <link>{abs_url(a['url'])}</link>\n"
+            f"      <guid>{abs_url(a['url'])}</guid>\n"
             f"      <pubDate>{a['date'].strftime('%a, %d %b %Y')} 00:00:00 +0100</pubDate>\n"
             f"      <description>{html.escape(a['description'])}</description>\n"
             "    </item>"
@@ -489,7 +532,7 @@ def build() -> None:
         '<rss version="2.0">\n'
         "  <channel>\n"
         f"    <title>{html.escape(SITE['name'])}</title>\n"
-        f"    <link>/</link>\n"
+        f"    <link>{abs_url('/')}</link>\n"
         f"    <description>{html.escape(SITE['description'])}</description>\n"
         f"    <language>de-de</language>\n"
         + "\n".join(items)
@@ -497,7 +540,7 @@ def build() -> None:
     )
     write(
         OUT / "robots.txt",
-        "User-agent: *\nAllow: /\nSitemap: /sitemap.xml\n",
+        "User-agent: *\nAllow: /\nSitemap: " + abs_url("/sitemap.xml") + "\n",
     )
     print("Done.")
 
