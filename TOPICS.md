@@ -1,0 +1,45 @@
+# Themen-Backlog Kalkkompass
+
+Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutzen: Kaffeevollautomaten zuerst, dann Spülmaschine, Waschmaschine, Wasserkocher.
+
+## Erledigt
+
+- [x] De’Longhi Magnifica S entkalken – `delonghi-magnifica-s-entkalken`
+- [x] Wasserhärte am Kaffeevollautomaten einstellen – `wasserhaerte-kaffeevollautomat-einstellen`
+- [x] Siemens EQ.6 Brühgruppe reinigen – `siemens-eq6-bruehgruppe-reinigen`
+- [x] Wasserfilter ja oder nein bei hartem Wasser – `wasserfilter-hartes-wasser`
+- [x] Spülmaschine bei hartem Wasser – `spuelmaschine-hartes-wasser`
+- [x] Philips Serie 2200/3200 (EP2220, EP3246 u. a.) entkalken – `philips-2200-3200-entkalken`
+
+## Offen – Kaffeevollautomaten (Modell + Aufgabe)
+
+- [ ] Philips Serie 2200/3200: Brühgruppe ausbauen, reinigen und fetten
+- [ ] Philips LatteGo: Milchsystem reinigen (täglich / gründlich)
+- [ ] Philips Serie 5400 / 4300 (Display): Entkalken über das Menü
+- [ ] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean
+- [ ] De’Longhi Dinamica / Dinamica Plus entkalken
+- [ ] De’Longhi Magnifica Evo entkalken
+- [ ] De’Longhi Magnifica S: Brühgruppe reinigen
+- [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
+- [ ] Siemens EQ.6 entkalken bzw. calc’nClean
+- [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
+- [ ] Bosch VeroCup / VeroCafe entkalken
+- [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
+- [ ] Melitta Caffeo Solo entkalken
+- [ ] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken
+- [ ] Melitta Caffeo: Brüheinheit reinigen
+- [ ] Jura E8 / ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart)
+- [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
+- [ ] Krups Evidence / Intuition: Entkalken
+- [ ] Krups Arabica / Essential (EA81…): Entkalken
+
+## Offen – Allgemein
+
+- [ ] Entkalker im Vergleich: Milchsäure, Zitronensäure, Amidosulfonsäure – was Hersteller erlauben
+- [ ] Warum Essig im Vollautomaten tabu ist – Herstelleraussagen
+- [ ] Kaffeevollautomat längere Zeit nicht benutzt: was die Anleitungen sagen
+- [ ] Entkalkung abgebrochen – was jetzt?
+- [ ] Wasserkocher entkalken: Herstellerhinweise
+- [ ] Waschmaschine und hartes Wasser: Dosierung nach Härtebereich
+- [ ] Spülmaschine: Wasserenthärter richtig einstellen (Bosch/Siemens/Miele)
+- [ ] Wasserhärte in Deutschland herausfinden: Versorger, Härtebereich, Umrechnung
