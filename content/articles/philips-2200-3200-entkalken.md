@@ -83,6 +83,8 @@ Wurde die Entkalkung nicht abgeschlossen, verlangt die Maschine laut Handbuch so
 
 Ein festes Intervall in Monaten, eine Literangabe für die Calc/Clean-Markierung oder eine Alternative zum Philips-Entkalker mit Dosierung nennen die hier genutzten Philips-Quellen nicht. Werte, die du dazu im Netz findest, stammen in der Regel von Händlern oder Ratgeberseiten, nicht aus dem Handbuch. Wir übernehmen sie deshalb nicht.
 
+Neben dem Entkalken braucht auch die Brühgruppe regelmäßig Pflege: Ausbau, Kaffeefettlöser-Tablette und Fetten beschreibt der Ratgeber [Philips Serie 2200 und 3200: Brühgruppe ausbauen, reinigen und fetten](/philips-2200-3200-bruehgruppe-reinigen-fetten/).
+
 ## Kurz gesagt
 
 Calc/Clean blinkt langsam → LatteGo ab, Schale und Satzbehälter leeren, AquaClean raus, ganze Flasche Philips-Entkalker plus Wasser bis Calc/Clean, 1,5-l-Gefäß unter beide Ausläufe, Calc/Clean 3 Sekunden halten, Start/Stopp. Tank leer → ausspülen, Wasser bis Calc/Clean, Start/Stopp, rund 3 Minuten spülen. Danach neuen AquaClean-Filter vorbereiten und aktivieren.
