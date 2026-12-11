@@ -12,10 +12,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Philips Serie 2200/3200 (EP2220, EP3246 u. a.) entkalken – `philips-2200-3200-entkalken`
 - [x] Philips Serie 2200/3200: Brühgruppe ausbauen, reinigen und fetten – `philips-2200-3200-bruehgruppe-reinigen-fetten`
 - [x] De’Longhi Dinamica (ECAM350.35/350.55, Display) entkalken – `delonghi-dinamica-entkalken`
+- [x] Philips LatteGo: Milchsystem reinigen (täglich / gründlich) – `philips-lattego-milchsystem-reinigen`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] Philips LatteGo: Milchsystem reinigen (täglich / gründlich)
 - [ ] Philips Serie 5400 / 4300 (Display): Entkalken über das Menü
 - [ ] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean
 - [ ] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken
