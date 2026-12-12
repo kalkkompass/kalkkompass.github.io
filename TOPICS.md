@@ -13,6 +13,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Philips Serie 2200/3200: Brühgruppe ausbauen, reinigen und fetten – `philips-2200-3200-bruehgruppe-reinigen-fetten`
 - [x] De’Longhi Dinamica (ECAM350.35/350.55, Display) entkalken – `delonghi-dinamica-entkalken`
 - [x] Philips LatteGo: Milchsystem reinigen (täglich / gründlich) – `philips-lattego-milchsystem-reinigen`
+- [x] Siemens EQ.6 / EQ.6 plus entkalken und calc’nClean – `siemens-eq6-entkalken-calcnclean`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
@@ -22,7 +23,6 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [ ] De’Longhi Magnifica Evo entkalken
 - [ ] De’Longhi Magnifica S: Brühgruppe reinigen
 - [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
-- [ ] Siemens EQ.6 entkalken bzw. calc’nClean
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
 - [ ] Bosch VeroCup / VeroCafe entkalken
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
