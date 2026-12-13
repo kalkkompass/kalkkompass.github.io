@@ -14,6 +14,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] De’Longhi Dinamica (ECAM350.35/350.55, Display) entkalken – `delonghi-dinamica-entkalken`
 - [x] Philips LatteGo: Milchsystem reinigen (täglich / gründlich) – `philips-lattego-milchsystem-reinigen`
 - [x] Siemens EQ.6 / EQ.6 plus entkalken und calc’nClean – `siemens-eq6-entkalken-calcnclean`
+- [x] Melitta Caffeo Solo (E950) entkalken – `melitta-caffeo-solo-entkalken`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
@@ -26,7 +27,6 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
 - [ ] Bosch VeroCup / VeroCafe entkalken
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
-- [ ] Melitta Caffeo Solo entkalken
 - [ ] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken
 - [ ] Melitta Caffeo: Brüheinheit reinigen
 - [ ] Jura E8 / ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart)
