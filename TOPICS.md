@@ -15,13 +15,13 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Philips LatteGo: Milchsystem reinigen (täglich / gründlich) – `philips-lattego-milchsystem-reinigen`
 - [x] Siemens EQ.6 / EQ.6 plus entkalken und calc’nClean – `siemens-eq6-entkalken-calcnclean`
 - [x] Melitta Caffeo Solo (E950) entkalken – `melitta-caffeo-solo-entkalken`
+- [x] De’Longhi Magnifica Evo (ECAM29X.6Y/29X.8Y, Milchkaraffe) entkalken – `delonghi-magnifica-evo-entkalken`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
 - [ ] Philips Serie 5400 / 4300 (Display): Entkalken über das Menü
 - [ ] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean
 - [ ] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken
-- [ ] De’Longhi Magnifica Evo entkalken
 - [ ] De’Longhi Magnifica S: Brühgruppe reinigen
 - [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
