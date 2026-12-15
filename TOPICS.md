@@ -16,6 +16,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Siemens EQ.6 / EQ.6 plus entkalken und calc’nClean – `siemens-eq6-entkalken-calcnclean`
 - [x] Melitta Caffeo Solo (E950) entkalken – `melitta-caffeo-solo-entkalken`
 - [x] De’Longhi Magnifica Evo (ECAM29X.6Y/29X.8Y, Milchkaraffe) entkalken – `delonghi-magnifica-evo-entkalken`
+- [x] Jura E8 (2018, EB, ED): Entkalken vs. Filterbetrieb (CLARIS Smart/Smart+) – `jura-e8-entkalken-claris-smart`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
@@ -29,7 +30,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
 - [ ] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken
 - [ ] Melitta Caffeo: Brüheinheit reinigen
-- [ ] Jura E8 / ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart)
+- [ ] Jura ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart / Smart mini)
 - [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
 - [ ] Krups Evidence / Intuition: Entkalken
 - [ ] Krups Arabica / Essential (EA81…): Entkalken
