@@ -17,10 +17,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Melitta Caffeo Solo (E950) entkalken – `melitta-caffeo-solo-entkalken`
 - [x] De’Longhi Magnifica Evo (ECAM29X.6Y/29X.8Y, Milchkaraffe) entkalken – `delonghi-magnifica-evo-entkalken`
 - [x] Jura E8 (2018, EB, ED): Entkalken vs. Filterbetrieb (CLARIS Smart/Smart+) – `jura-e8-entkalken-claris-smart`
+- [x] Philips Serie 4300/5400 (Display, EP4346, EP5441 u. a.) entkalken über das Clean-Menü – `philips-4300-5400-entkalken`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] Philips Serie 5400 / 4300 (Display): Entkalken über das Menü
 - [ ] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean
 - [ ] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken
 - [ ] De’Longhi Magnifica S: Brühgruppe reinigen
