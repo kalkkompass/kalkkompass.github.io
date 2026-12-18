@@ -19,6 +19,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Jura E8 (2018, EB, ED): Entkalken vs. Filterbetrieb (CLARIS Smart/Smart+) – `jura-e8-entkalken-claris-smart`
 - [x] Philips Serie 4300/5400 (Display, EP4346, EP5441 u. a.) entkalken über das Clean-Menü – `philips-4300-5400-entkalken`
 - [x] De’Longhi Magnifica S: Brühgruppe ausbauen, reinigen und einsetzen – `delonghi-magnifica-s-bruehgruppe-reinigen`
+- [x] Bosch VeroCup 100/300 (TIS3.1../TIS3.3..) entkalken (Calc’nClean) – `bosch-verocup-entkalken-calcnclean`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
@@ -26,7 +27,6 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [ ] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken
 - [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
-- [ ] Bosch VeroCup / VeroCafe entkalken
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
 - [ ] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken
 - [ ] Melitta Caffeo: Brüheinheit reinigen
