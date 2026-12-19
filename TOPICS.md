@@ -20,6 +20,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Philips Serie 4300/5400 (Display, EP4346, EP5441 u. a.) entkalken über das Clean-Menü – `philips-4300-5400-entkalken`
 - [x] De’Longhi Magnifica S: Brühgruppe ausbauen, reinigen und einsetzen – `delonghi-magnifica-s-bruehgruppe-reinigen`
 - [x] Bosch VeroCup 100/300 (TIS3.1../TIS3.3..) entkalken (Calc’nClean) – `bosch-verocup-entkalken-calcnclean`
+- [x] Krups Arabica / Essential (EA81…) entkalken – `krups-arabica-essential-ea81-entkalken`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
@@ -33,7 +34,6 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [ ] Jura ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart / Smart mini)
 - [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
 - [ ] Krups Evidence / Intuition: Entkalken
-- [ ] Krups Arabica / Essential (EA81…): Entkalken
 
 ## Offen – Allgemein
 
