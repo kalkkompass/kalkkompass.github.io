@@ -21,10 +21,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] De’Longhi Magnifica S: Brühgruppe ausbauen, reinigen und einsetzen – `delonghi-magnifica-s-bruehgruppe-reinigen`
 - [x] Bosch VeroCup 100/300 (TIS3.1../TIS3.3..) entkalken (Calc’nClean) – `bosch-verocup-entkalken-calcnclean`
 - [x] Krups Arabica / Essential (EA81…) entkalken – `krups-arabica-essential-ea81-entkalken`
+- [x] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean – `saeco-picobaristo-xelsis-entkalken-aquaclean`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean
 - [ ] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken
 - [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
