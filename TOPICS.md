@@ -22,6 +22,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Bosch VeroCup 100/300 (TIS3.1../TIS3.3..) entkalken (Calc’nClean) – `bosch-verocup-entkalken-calcnclean`
 - [x] Krups Arabica / Essential (EA81…) entkalken – `krups-arabica-essential-ea81-entkalken`
 - [x] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean – `saeco-picobaristo-xelsis-entkalken-aquaclean`
+- [x] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken – `melitta-barista-ts-t-smart-easy-cleaning-entkalken`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
@@ -29,7 +30,6 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
-- [ ] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken
 - [ ] Melitta Caffeo: Brüheinheit reinigen
 - [ ] Jura ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart / Smart mini)
 - [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
