@@ -24,9 +24,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Saeco (PicoBaristo / Xelsis): Entkalken und AquaClean – `saeco-picobaristo-xelsis-entkalken-aquaclean`
 - [x] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken – `melitta-barista-ts-t-smart-easy-cleaning-entkalken`
 
+- [x] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken – `delonghi-dinamica-plus-ecam350-15-entkalken`
+
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken
 - [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
