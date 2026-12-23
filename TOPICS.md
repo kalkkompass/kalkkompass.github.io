@@ -25,6 +25,7 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Melitta Barista TS/T Smart: Easy Cleaning und Entkalken – `melitta-barista-ts-t-smart-easy-cleaning-entkalken`
 
 - [x] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken – `delonghi-dinamica-plus-ecam350-15-entkalken`
+- [x] Jura ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart / Smart mini) – `jura-ena-8-entkalken-claris-smart-mini`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
@@ -32,7 +33,6 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
 - [ ] Melitta Caffeo: Brüheinheit reinigen
-- [ ] Jura ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart / Smart mini)
 - [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
 - [ ] Krups Evidence / Intuition: Entkalken
 
