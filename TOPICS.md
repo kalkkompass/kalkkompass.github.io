@@ -26,10 +26,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 
 - [x] De’Longhi Dinamica Plus (Touchscreen) und Dinamica ohne Display (ECAM350.15) entkalken – `delonghi-dinamica-plus-ecam350-15-entkalken`
 - [x] Jura ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart / Smart mini) – `jura-ena-8-entkalken-claris-smart-mini`
+- [x] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen – `delonghi-eletta-explore-lattecrema-reinigen`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen
 - [ ] Siemens EQ.500 / EQ.700: Milchsystem reinigen
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
 - [ ] Melitta Caffeo: Brüheinheit reinigen
