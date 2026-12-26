@@ -28,11 +28,11 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Jura ENA 8: Entkalken vs. Filterbetrieb (CLARIS Smart / Smart mini) – `jura-ena-8-entkalken-claris-smart-mini`
 - [x] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen – `delonghi-eletta-explore-lattecrema-reinigen`
 - [x] Siemens EQ.500 / EQ.700: Milchsystem reinigen – `siemens-eq500-eq700-milchsystem-reinigen`
+- [x] Melitta Caffeo: Brüheinheit reinigen – `melitta-caffeo-brueheinheit-reinigen`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
-- [ ] Melitta Caffeo: Brüheinheit reinigen
 - [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
 - [ ] Krups Evidence / Intuition: Entkalken
 
