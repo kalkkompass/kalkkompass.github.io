@@ -29,12 +29,12 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] De’Longhi Eletta Explore: Milchsystem LatteCrema reinigen – `delonghi-eletta-explore-lattecrema-reinigen`
 - [x] Siemens EQ.500 / EQ.700: Milchsystem reinigen – `siemens-eq500-eq700-milchsystem-reinigen`
 - [x] Melitta Caffeo: Brüheinheit reinigen – `melitta-caffeo-brueheinheit-reinigen`
+- [x] Krups Evidence (EA89…) / Intuition (EA87…): Entkalken – `krups-evidence-intuition-entkalken`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
 - [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
 - [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
-- [ ] Krups Evidence / Intuition: Entkalken
 
 ## Offen – Allgemein
 
