@@ -30,10 +30,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Siemens EQ.500 / EQ.700: Milchsystem reinigen – `siemens-eq500-eq700-milchsystem-reinigen`
 - [x] Melitta Caffeo: Brüheinheit reinigen – `melitta-caffeo-brueheinheit-reinigen`
 - [x] Krups Evidence (EA89…) / Intuition (EA87…): Entkalken – `krups-evidence-intuition-entkalken`
+- [x] Bosch Serie 4/6 VeroCafe (TPR4…/TPR6…): Brüheinheit reinigen (Backlog-Name „VeroBarista“; VeroBarista TIS65… ist ein Exportmodell mit anderer Mechanik) – `bosch-serie-4-6-verocafe-brueheinheit-reinigen`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] Bosch Serie 4/6 (VeroBarista): Brüheinheit reinigen
 - [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
 
 ## Offen – Allgemein
