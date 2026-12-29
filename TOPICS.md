@@ -31,10 +31,9 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Melitta Caffeo: Brüheinheit reinigen – `melitta-caffeo-brueheinheit-reinigen`
 - [x] Krups Evidence (EA89…) / Intuition (EA87…): Entkalken – `krups-evidence-intuition-entkalken`
 - [x] Bosch Serie 4/6 VeroCafe (TPR4…/TPR6…): Brüheinheit reinigen (Backlog-Name „VeroBarista“; VeroBarista TIS65… ist ein Exportmodell mit anderer Mechanik) – `bosch-serie-4-6-verocafe-brueheinheit-reinigen`
+- [x] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit (E8 und ENA 8) – `jura-e8-ena8-reinigungsprogramm-reinigungstablette`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
-
-- [ ] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit
 
 ## Offen – Allgemein
 
