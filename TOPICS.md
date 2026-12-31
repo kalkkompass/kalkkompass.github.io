@@ -33,10 +33,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Bosch Serie 4/6 VeroCafe (TPR4…/TPR6…): Brüheinheit reinigen (Backlog-Name „VeroBarista“; VeroBarista TIS65… ist ein Exportmodell mit anderer Mechanik) – `bosch-serie-4-6-verocafe-brueheinheit-reinigen`
 - [x] Jura: Reinigungsprogramm mit Tablette – Ablauf und Häufigkeit (E8 und ENA 8) – `jura-e8-ena8-reinigungsprogramm-reinigungstablette`
 - [x] Siemens EQ.500 / EQ.700 entkalken und calc’nClean – `siemens-eq500-eq700-entkalken-calcnclean`
+- [x] De’Longhi Magnifica S: Milchaufschäumer (Cappuccino-Düse) reinigen – `delonghi-magnifica-s-milchaufschaeumer-reinigen`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] De’Longhi Magnifica S: Milchaufschäumer (Cappuccino-Düse) reinigen
 - [ ] De’Longhi Magnifica Start entkalken
 - [ ] De’Longhi Rivelia entkalken und Brühgruppe reinigen
 - [ ] De’Longhi Eletta Explore entkalken
