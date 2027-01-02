@@ -35,10 +35,10 @@ Erledigte Themen sind mit `[x]` markiert (mit Slug). Reihenfolge grob nach Nutze
 - [x] Siemens EQ.500 / EQ.700 entkalken und calc’nClean – `siemens-eq500-eq700-entkalken-calcnclean`
 - [x] De’Longhi Magnifica S: Milchaufschäumer (Cappuccino-Düse) reinigen – `delonghi-magnifica-s-milchaufschaeumer-reinigen`
 - [x] De’Longhi Magnifica Start entkalken – `delonghi-magnifica-start-entkalken`
+- [x] De’Longhi Rivelia entkalken und Brühgruppe reinigen – `delonghi-rivelia-entkalken-brueheinheit-reinigen`
 
 ## Offen – Kaffeevollautomaten (Modell + Aufgabe)
 
-- [ ] De’Longhi Rivelia entkalken und Brühgruppe reinigen
 - [ ] De’Longhi Eletta Explore entkalken
 - [ ] Philips Serie 1200 entkalken und Brühgruppe reinigen
 - [ ] Philips AquaClean-Wasserfilter einsetzen und wechseln
